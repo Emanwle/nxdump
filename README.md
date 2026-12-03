@@ -2,7 +2,7 @@
 
 Android 10+ tool to extract **ExeFS**, **RomFS** and **DLC** from your own XCI / NSP / NCA dumps,
 with **updates merged on top** (BKTR patching). Material 3, dynamic colour, dark mode.
-No emulation — extraction only.
+No emulation — extraction only..
 
 ## Using it
 1. **Setup wizard**: pick `prod.keys` (required; `title.keys` optional), your game folder, and an output folder.
